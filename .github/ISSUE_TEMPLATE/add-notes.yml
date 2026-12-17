@@ -1,0 +1,66 @@
+name: Add notes
+description: Bullet points, a write-up or a tip. It doesn't need to be tidy.
+title: "Notes: "
+labels: ["notes"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. This is public, so please leave out cohort members' names and startups, contact details and pitch feedback.
+  - type: dropdown
+    id: session
+    attributes:
+      label: Which session?
+      options:
+        - "2 Nov, Welcome and investor panel"
+        - "3 Nov, Founder attributes"
+        - "5 Nov, Finding a problem worth solving"
+        - "9 Nov, Market validation"
+        - "10 Nov, Customer interview lab and concierge test"
+        - "12 Nov, Talking to customers before you build"
+        - "16 Nov, Designing a testable product"
+        - "17 Nov, The founder growth playbook"
+        - "18 Nov, Building with AI"
+        - "18 Nov, User research and UX"
+        - "19 Nov, From idea to a testable offer"
+        - "23 Nov, Business models and unit economics"
+        - "24 Nov, Hire your first agent"
+        - "25 Nov, Pricing workshop"
+        - "26 Nov, Charging from day one"
+        - "27 Nov, Pitch deck and data room"
+        - "7 Dec, Go-to-market, competition and early traction"
+        - "8 Dec, Channel experiments and traction dashboard"
+        - "9 Dec, Setting up your business in the UAE"
+        - "10 Dec, Start before you're ready"
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Your notes
+      description: Paste what you have. Five bullet points from memory are plenty.
+    validations:
+      required: true
+  - type: dropdown
+    id: basis
+    attributes:
+      label: What are they based on?
+      options:
+        - My memory
+        - Notes I took
+        - Photos of the slides
+        - A recording or transcript
+        - Something else
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: It doesn't name cohort members, their startups or anyone's contact details.
+          required: true
+        - label: It has no pitch feedback, and nothing a speaker asked to keep private.
+          required: true
+        - label: I'm happy for it to be public.
+          required: true

@@ -1,0 +1,19 @@
+name: Fix or remove something
+description: A mistake, something out of date, or something you said that you'd like changed or taken out.
+title: "Fix: "
+labels: ["fix"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which page?
+      description: The page's name or link.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: If you were the speaker, say so. You don't need to give a reason.
+    validations:
+      required: true
